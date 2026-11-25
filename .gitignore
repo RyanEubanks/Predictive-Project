@@ -29,6 +29,9 @@ renv/python/
 renv/sandbox/
 renv/staging/
 
+# Generated data (rebuild with R/01_load_data.R)
+data/*.rds
+
 # Environment / secrets
 .Renviron
 .env
