@@ -1,0 +1,45 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+*.Rproj.user
+
+# R session / build artifacts
+*-Ex.R
+/*.tar.gz
+/*.Rcheck/
+.Rcache/
+
+# Knitr / R Markdown / Quarto output
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+rsconnect/
+/.quarto/
+
+# renv (keep renv.lock and renv/activate.R, ignore the library)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Environment / secrets
+.Renviron
+.env
+
+# Shiny
+*.shinyapps
+
+# pkgdown
+docs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
