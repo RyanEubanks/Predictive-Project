@@ -29,6 +29,13 @@ renv/python/
 renv/sandbox/
 renv/staging/
 
+# Personal files, not shared with the group (repo = code + data only)
+course_materials/
+docs/
+report/
+tools/
+output/
+
 # Generated data (rebuild with R/01_load_data.R)
 data/*.rds
 
@@ -39,10 +46,12 @@ data/*.rds
 # Shiny
 *.shinyapps
 
-# pkgdown
-docs/
 
 # OS files
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# R default plot file and Office lock files
+Rplots.pdf
+~$*
