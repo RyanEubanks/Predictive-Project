@@ -32,6 +32,7 @@ Predictive Project/
 │   ├── Part2_Data_Quality.R      # Part 2: missing data and cleaning
 │   ├── Part3_EDA.R               # Part 3: exploratory analysis and the three questions
 │   └── Part4_Models.R            # Part 4: logistic regression and decision tree
+│   └── Part5_Evaluation.R        # Part 5: model evaluation and comparison
 ├── data/
 │   ├── psam_p01.csv              # 2024 ACS PUMS person file, Alabama
 │   ├── PUMS_Data_Dictionary_2024.csv
